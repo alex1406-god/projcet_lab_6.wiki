@@ -1,0 +1,1 @@
+[](https://github.com/alex1406-god/projcet_lab_6/wiki/Функциональные-требования)
